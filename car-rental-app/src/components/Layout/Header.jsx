@@ -1,37 +1,30 @@
-import { useState } from 'react';
-import { NavLink, Link } from 'react-router-dom';
+import { NavLink } from 'react-router-dom'
+import styles from './Header.module.css'
+
+const NAV_ITEMS = [
+  { to: '/cars', label: 'Cars' },
+  { to: '/gallery', label: 'Gallery' },
+  { to: '/contacts', label: 'Contacts' },
+]
 
 export default function Header(){
-    const [user, setUser] = useState(null);
-
-    const handleAuth = () => {
-        if(user) setUser(null);
-        else setUser({ name: 'Alex M.', avatar: 'AM' });
-    }
-
-
-    return(
-        <header className="header">
-            <div className="header__inner">
-                <Link to="/" className="header__logo">VELORE</Link>
-                <nav className="header__nav">
-                    <div className='header-nav__item'>
-                        <NavLink to="/" className="header__link">CARS</NavLink>
-                    </div>
-                    <div className='header-nav__item'>
-                        <NavLink to="/gallery" className="header__link">GALLERY</NavLink>
-                    </div>
-                    <div className='header-nav__item'>
-                        <NavLink to="/contacts" className="header__link">CONTACTS</NavLink>
-                    </div>
-                </nav>
-
-                <button type='button' className='header__user-btn' onClick={handleAuth}>
-                    {user ? (<span>👤 {user.name} (Вийти)</span>) : (<span>👤 Увійти</span>)}
-                </button>
-
-        
-            </div>
-        </header>
-    );
+     return (
+    <header className={styles.header}>
+      <NavLink to="/" className={styles.logo}>VELORE</NavLink>
+      <nav>
+        <ul className={styles.menu}>
+          {NAV_ITEMS.map((item) => (
+            <li key={item.to}>
+              <NavLink
+                to={item.to}
+                className={({ isActive }) => (isActive ? styles.active : styles.link)}
+              >
+                {item.label}
+              </NavLink>
+            </li>
+          ))}
+        </ul>
+      </nav>
+    </header>
+  )
 }
