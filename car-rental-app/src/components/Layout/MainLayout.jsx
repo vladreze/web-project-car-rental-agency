@@ -17,8 +17,8 @@ export default function MainLayout(){
           <Breadcrumbs />
           <div className={styles.scroll}>
             <Outlet />
-            <Footer />
           </div>
+          <Footer />
         </div>
       </div>
     </div>

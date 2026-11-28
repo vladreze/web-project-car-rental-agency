@@ -1,0 +1,29 @@
+.group {
+  margin: 0;
+  padding: 0;
+  border: none;
+  min-width: 140px;
+}
+
+.title {
+  padding: 0;
+  margin-bottom: var(--space-2);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 4px 0;
+  font-size: 14px;
+  color: var(--color-muted);
+  cursor: pointer;
+}
+
+.option input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--color-accent);
+}
