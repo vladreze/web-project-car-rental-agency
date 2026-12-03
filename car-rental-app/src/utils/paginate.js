@@ -1,4 +1,4 @@
-export const PAGE_SIZE = 9
+export const PAGE_SIZE = 10
 
 export function paginate(items, page, pageSize = PAGE_SIZE) {
   const totalPages = Math.max(1, Math.ceil(items.length / pageSize))

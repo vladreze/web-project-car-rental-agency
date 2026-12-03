@@ -12,15 +12,34 @@
     "pricePerDay": 320,
     "rating": 4.9,
     "image": "https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?auto=format&fit=crop&w=800&q=80",
-    "bookedDates": ["2026-11-20", "2026-11-21"],
+    "bookedDates": [
+      "2026-11-20",
+      "2026-11-21"
+    ],
     "reviews": [
       {
-        "id": "r1",
-        "author": "Олександр К.",
-        "date": "2026-10-15",
-        "text": "Неймовірний звук двигуна і бездоганний сервіс у салоні."
+        "id": "1-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "Aston Martin Vantage was in excellent condition and a pleasure to drive. The pickup was smooth and the car felt special throughout the trip."
+      },
+      {
+        "id": "1-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 5,
+        "text": "A memorable experience with the Aston Martin Vantage. Comfortable, beautifully presented and perfect for our time in Monaco."
+      },
+      {
+        "id": "1-r3",
+        "author": "Daniel R.",
+        "date": "2026-08-08",
+        "rating": 4,
+        "text": "Really enjoyed the Aston Martin Vantage. The team was helpful and the car matched the description. I would rent it again."
       }
-    ]
+    ],
+    "description": "Experience Aston Martin Vantage, a carefully selected sports vehicle from the Velore collection. Its distinctive design, refined cabin and confident performance make it an excellent choice for exploring Monaco in comfort and style."
   },
   {
     "id": "2",
@@ -35,8 +54,34 @@
     "pricePerDay": 295,
     "rating": 4.8,
     "image": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=800&q=80",
-    "bookedDates": ["2026-11-22", "2026-11-23"],
-    "reviews": []
+    "bookedDates": [
+      "2026-11-22",
+      "2026-11-23"
+    ],
+    "reviews": [
+      {
+        "id": "2-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "Mercedes-AMG GT was in excellent condition and a pleasure to drive. The pickup was smooth and the car felt special throughout the trip."
+      },
+      {
+        "id": "2-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 5,
+        "text": "A memorable experience with the Mercedes-AMG GT. Comfortable, beautifully presented and perfect for our time in Monaco."
+      },
+      {
+        "id": "2-r3",
+        "author": "Daniel R.",
+        "date": "2026-08-08",
+        "rating": 4,
+        "text": "Really enjoyed the Mercedes-AMG GT. The team was helpful and the car matched the description. I would rent it again."
+      }
+    ],
+    "description": "Experience Mercedes-AMG GT, a carefully selected sports vehicle from the Velore collection. Its distinctive design, refined cabin and confident performance make it an excellent choice for exploring Monaco in comfort and style."
   },
   {
     "id": "3",
@@ -51,8 +96,33 @@
     "pricePerDay": 280,
     "rating": 4.9,
     "image": "https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=800&q=80",
-    "bookedDates": ["2026-11-25"],
-    "reviews": []
+    "bookedDates": [
+      "2026-11-25"
+    ],
+    "reviews": [
+      {
+        "id": "3-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "Range Rover Autobiography was in excellent condition and a pleasure to drive. The pickup was smooth and the car felt special throughout the trip."
+      },
+      {
+        "id": "3-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 5,
+        "text": "A memorable experience with the Range Rover Autobiography. Comfortable, beautifully presented and perfect for our time in Monaco."
+      },
+      {
+        "id": "3-r3",
+        "author": "Daniel R.",
+        "date": "2026-08-08",
+        "rating": 4,
+        "text": "Really enjoyed the Range Rover Autobiography. The team was helpful and the car matched the description. I would rent it again."
+      }
+    ],
+    "description": "Experience Range Rover Autobiography, a carefully selected suv vehicle from the Velore collection. Its distinctive design, refined cabin and confident performance make it an excellent choice for exploring Monaco in comfort and style."
   },
   {
     "id": "4",
@@ -68,7 +138,30 @@
     "rating": 5.0,
     "image": "https://images.unsplash.com/photo-1503376713241-96215c2d9f76?auto=format&fit=crop&w=800&q=80",
     "bookedDates": [],
-    "reviews": []
+    "reviews": [
+      {
+        "id": "4-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "Porsche 911 Carrera was in excellent condition and a pleasure to drive. The pickup was smooth and the car felt special throughout the trip."
+      },
+      {
+        "id": "4-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 5,
+        "text": "A memorable experience with the Porsche 911 Carrera. Comfortable, beautifully presented and perfect for our time in Monaco."
+      },
+      {
+        "id": "4-r3",
+        "author": "Daniel R.",
+        "date": "2026-08-08",
+        "rating": 4,
+        "text": "Really enjoyed the Porsche 911 Carrera. The team was helpful and the car matched the description. I would rent it again."
+      }
+    ],
+    "description": "Experience Porsche 911 Carrera, a carefully selected sports vehicle from the Velore collection. Its distinctive design, refined cabin and confident performance make it an excellent choice for exploring Monaco in comfort and style."
   },
   {
     "id": "5",
@@ -83,8 +176,34 @@
     "pricePerDay": 620,
     "rating": 5.0,
     "image": "https://images.unsplash.com/photo-1631295868223-63265b40d9e4?auto=format&fit=crop&w=800&q=80",
-    "bookedDates": ["2026-11-19", "2026-11-20"],
-    "reviews": []
+    "bookedDates": [
+      "2026-11-19",
+      "2026-11-20"
+    ],
+    "reviews": [
+      {
+        "id": "5-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "Rolls-Royce Ghost was in excellent condition and a pleasure to drive. The pickup was smooth and the car felt special throughout the trip."
+      },
+      {
+        "id": "5-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 5,
+        "text": "A memorable experience with the Rolls-Royce Ghost. Comfortable, beautifully presented and perfect for our time in Monaco."
+      },
+      {
+        "id": "5-r3",
+        "author": "Daniel R.",
+        "date": "2026-08-08",
+        "rating": 4,
+        "text": "Really enjoyed the Rolls-Royce Ghost. The team was helpful and the car matched the description. I would rent it again."
+      }
+    ],
+    "description": "Experience Rolls-Royce Ghost, a carefully selected luxury vehicle from the Velore collection. Its distinctive design, refined cabin and confident performance make it an excellent choice for exploring Monaco in comfort and style."
   },
   {
     "id": "6",
@@ -100,7 +219,30 @@
     "rating": 4.9,
     "image": "https://images.unsplash.com/photo-1580274455191-1c62238fa333?auto=format&fit=crop&w=800&q=80",
     "bookedDates": [],
-    "reviews": []
+    "reviews": [
+      {
+        "id": "6-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "Bentley Flying Spur was in excellent condition and a pleasure to drive. The pickup was smooth and the car felt special throughout the trip."
+      },
+      {
+        "id": "6-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 5,
+        "text": "A memorable experience with the Bentley Flying Spur. Comfortable, beautifully presented and perfect for our time in Monaco."
+      },
+      {
+        "id": "6-r3",
+        "author": "Daniel R.",
+        "date": "2026-08-08",
+        "rating": 4,
+        "text": "Really enjoyed the Bentley Flying Spur. The team was helpful and the car matched the description. I would rent it again."
+      }
+    ],
+    "description": "Experience Bentley Flying Spur, a carefully selected luxury vehicle from the Velore collection. Its distinctive design, refined cabin and confident performance make it an excellent choice for exploring Monaco in comfort and style."
   },
   {
     "id": "7",
@@ -115,8 +257,33 @@
     "pricePerDay": 570,
     "rating": 4.9,
     "image": "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=800&q=80",
-    "bookedDates": ["2026-11-24"],
-    "reviews": []
+    "bookedDates": [
+      "2026-11-24"
+    ],
+    "reviews": [
+      {
+        "id": "7-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "Lamborghini Huracán was in excellent condition and a pleasure to drive. The pickup was smooth and the car felt special throughout the trip."
+      },
+      {
+        "id": "7-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 5,
+        "text": "A memorable experience with the Lamborghini Huracán. Comfortable, beautifully presented and perfect for our time in Monaco."
+      },
+      {
+        "id": "7-r3",
+        "author": "Daniel R.",
+        "date": "2026-08-08",
+        "rating": 4,
+        "text": "Really enjoyed the Lamborghini Huracán. The team was helpful and the car matched the description. I would rent it again."
+      }
+    ],
+    "description": "Experience Lamborghini Huracán, a carefully selected sports vehicle from the Velore collection. Its distinctive design, refined cabin and confident performance make it an excellent choice for exploring Monaco in comfort and style."
   },
   {
     "id": "8",
@@ -132,7 +299,30 @@
     "rating": 4.8,
     "image": "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=800&q=80",
     "bookedDates": [],
-    "reviews": []
+    "reviews": [
+      {
+        "id": "8-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "BMW M8 Competition was in excellent condition and a pleasure to drive. The pickup was smooth and the car felt special throughout the trip."
+      },
+      {
+        "id": "8-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 5,
+        "text": "A memorable experience with the BMW M8 Competition. Comfortable, beautifully presented and perfect for our time in Monaco."
+      },
+      {
+        "id": "8-r3",
+        "author": "Daniel R.",
+        "date": "2026-08-08",
+        "rating": 4,
+        "text": "Really enjoyed the BMW M8 Competition. The team was helpful and the car matched the description. I would rent it again."
+      }
+    ],
+    "description": "Experience BMW M8 Competition, a carefully selected luxury vehicle from the Velore collection. Its distinctive design, refined cabin and confident performance make it an excellent choice for exploring Monaco in comfort and style."
   },
   {
     "id": "9",
@@ -148,7 +338,30 @@
     "rating": 4.9,
     "image": "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=800&q=80",
     "bookedDates": [],
-    "reviews": []
+    "reviews": [
+      {
+        "id": "9-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "Audi R8 V10 was in excellent condition and a pleasure to drive. The pickup was smooth and the car felt special throughout the trip."
+      },
+      {
+        "id": "9-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 5,
+        "text": "A memorable experience with the Audi R8 V10. Comfortable, beautifully presented and perfect for our time in Monaco."
+      },
+      {
+        "id": "9-r3",
+        "author": "Daniel R.",
+        "date": "2026-08-08",
+        "rating": 4,
+        "text": "Really enjoyed the Audi R8 V10. The team was helpful and the car matched the description. I would rent it again."
+      }
+    ],
+    "description": "Experience Audi R8 V10, a carefully selected sports vehicle from the Velore collection. Its distinctive design, refined cabin and confident performance make it an excellent choice for exploring Monaco in comfort and style."
   },
   {
     "id": "10",
@@ -163,8 +376,33 @@
     "pricePerDay": 290,
     "rating": 4.7,
     "image": "https://images.unsplash.com/photo-1503376713241-96215c2d9f76?auto=format&fit=crop&w=800&q=80",
-    "bookedDates": ["2026-11-26"],
-    "reviews": []
+    "bookedDates": [
+      "2026-11-26"
+    ],
+    "reviews": [
+      {
+        "id": "10-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "Porsche Cayenne Turbo was in excellent condition and a pleasure to drive. The pickup was smooth and the car felt special throughout the trip."
+      },
+      {
+        "id": "10-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 5,
+        "text": "A memorable experience with the Porsche Cayenne Turbo. Comfortable, beautifully presented and perfect for our time in Monaco."
+      },
+      {
+        "id": "10-r3",
+        "author": "Daniel R.",
+        "date": "2026-08-08",
+        "rating": 4,
+        "text": "Really enjoyed the Porsche Cayenne Turbo. The team was helpful and the car matched the description. I would rent it again."
+      }
+    ],
+    "description": "Experience Porsche Cayenne Turbo, a carefully selected suv vehicle from the Velore collection. Its distinctive design, refined cabin and confident performance make it an excellent choice for exploring Monaco in comfort and style."
   },
   {
     "id": "11",
@@ -179,8 +417,33 @@
     "pricePerDay": 690,
     "rating": 5.0,
     "image": "https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&w=800&q=80",
-    "bookedDates": ["2026-11-21"],
-    "reviews": []
+    "bookedDates": [
+      "2026-11-21"
+    ],
+    "reviews": [
+      {
+        "id": "11-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "Ferrari F8 Tributo was in excellent condition and a pleasure to drive. The pickup was smooth and the car felt special throughout the trip."
+      },
+      {
+        "id": "11-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 5,
+        "text": "A memorable experience with the Ferrari F8 Tributo. Comfortable, beautifully presented and perfect for our time in Monaco."
+      },
+      {
+        "id": "11-r3",
+        "author": "Daniel R.",
+        "date": "2026-08-08",
+        "rating": 4,
+        "text": "Really enjoyed the Ferrari F8 Tributo. The team was helpful and the car matched the description. I would rent it again."
+      }
+    ],
+    "description": "Experience Ferrari F8 Tributo, a carefully selected sports vehicle from the Velore collection. Its distinctive design, refined cabin and confident performance make it an excellent choice for exploring Monaco in comfort and style."
   },
   {
     "id": "12",
@@ -196,7 +459,30 @@
     "rating": 4.9,
     "image": "https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=800&q=80",
     "bookedDates": [],
-    "reviews": []
+    "reviews": [
+      {
+        "id": "12-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "Mercedes-Maybach S 580 was in excellent condition and a pleasure to drive. The pickup was smooth and the car felt special throughout the trip."
+      },
+      {
+        "id": "12-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 5,
+        "text": "A memorable experience with the Mercedes-Maybach S 580. Comfortable, beautifully presented and perfect for our time in Monaco."
+      },
+      {
+        "id": "12-r3",
+        "author": "Daniel R.",
+        "date": "2026-08-08",
+        "rating": 4,
+        "text": "Really enjoyed the Mercedes-Maybach S 580. The team was helpful and the car matched the description. I would rent it again."
+      }
+    ],
+    "description": "Experience Mercedes-Maybach S 580, a carefully selected luxury vehicle from the Velore collection. Its distinctive design, refined cabin and confident performance make it an excellent choice for exploring Monaco in comfort and style."
   },
   {
     "id": "13",
@@ -212,7 +498,30 @@
     "rating": 4.7,
     "image": "https://images.unsplash.com/photo-1556189250-72ba954cfc2b?auto=format&fit=crop&w=800&q=80",
     "bookedDates": [],
-    "reviews": []
+    "reviews": [
+      {
+        "id": "13-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "BMW X7 M60i was in excellent condition and a pleasure to drive. The pickup was smooth and the car felt special throughout the trip."
+      },
+      {
+        "id": "13-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 5,
+        "text": "A memorable experience with the BMW X7 M60i. Comfortable, beautifully presented and perfect for our time in Monaco."
+      },
+      {
+        "id": "13-r3",
+        "author": "Daniel R.",
+        "date": "2026-08-08",
+        "rating": 4,
+        "text": "Really enjoyed the BMW X7 M60i. The team was helpful and the car matched the description. I would rent it again."
+      }
+    ],
+    "description": "Experience BMW X7 M60i, a carefully selected suv vehicle from the Velore collection. Its distinctive design, refined cabin and confident performance make it an excellent choice for exploring Monaco in comfort and style."
   },
   {
     "id": "14",
@@ -228,7 +537,30 @@
     "rating": 4.8,
     "image": "https://images.unsplash.com/photo-1542362567-b07e54358753?auto=format&fit=crop&w=800&q=80",
     "bookedDates": [],
-    "reviews": []
+    "reviews": [
+      {
+        "id": "14-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "Porsche 718 Cayman GT4 was in excellent condition and a pleasure to drive. The pickup was smooth and the car felt special throughout the trip."
+      },
+      {
+        "id": "14-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 5,
+        "text": "A memorable experience with the Porsche 718 Cayman GT4. Comfortable, beautifully presented and perfect for our time in Monaco."
+      },
+      {
+        "id": "14-r3",
+        "author": "Daniel R.",
+        "date": "2026-08-08",
+        "rating": 4,
+        "text": "Really enjoyed the Porsche 718 Cayman GT4. The team was helpful and the car matched the description. I would rent it again."
+      }
+    ],
+    "description": "Experience Porsche 718 Cayman GT4, a carefully selected sports vehicle from the Velore collection. Its distinctive design, refined cabin and confident performance make it an excellent choice for exploring Monaco in comfort and style."
   },
   {
     "id": "15",
@@ -244,7 +576,30 @@
     "rating": 4.6,
     "image": "https://images.unsplash.com/photo-1544636331-e26879cd4d9b?auto=format&fit=crop&w=800&q=80",
     "bookedDates": [],
-    "reviews": []
+    "reviews": [
+      {
+        "id": "15-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "Maserati GranTurismo was in excellent condition and a pleasure to drive. The pickup was smooth and the car felt special throughout the trip."
+      },
+      {
+        "id": "15-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 5,
+        "text": "A memorable experience with the Maserati GranTurismo. Comfortable, beautifully presented and perfect for our time in Monaco."
+      },
+      {
+        "id": "15-r3",
+        "author": "Daniel R.",
+        "date": "2026-08-08",
+        "rating": 4,
+        "text": "Really enjoyed the Maserati GranTurismo. The team was helpful and the car matched the description. I would rent it again."
+      }
+    ],
+    "description": "Experience Maserati GranTurismo, a carefully selected luxury vehicle from the Velore collection. Its distinctive design, refined cabin and confident performance make it an excellent choice for exploring Monaco in comfort and style."
   },
   {
     "id": "16",
@@ -259,8 +614,33 @@
     "pricePerDay": 540,
     "rating": 4.9,
     "image": "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=800&q=80",
-    "bookedDates": ["2026-11-28"],
-    "reviews": []
+    "bookedDates": [
+      "2026-11-28"
+    ],
+    "reviews": [
+      {
+        "id": "16-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "Lamborghini Urus was in excellent condition and a pleasure to drive. The pickup was smooth and the car felt special throughout the trip."
+      },
+      {
+        "id": "16-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 5,
+        "text": "A memorable experience with the Lamborghini Urus. Comfortable, beautifully presented and perfect for our time in Monaco."
+      },
+      {
+        "id": "16-r3",
+        "author": "Daniel R.",
+        "date": "2026-08-08",
+        "rating": 4,
+        "text": "Really enjoyed the Lamborghini Urus. The team was helpful and the car matched the description. I would rent it again."
+      }
+    ],
+    "description": "Experience Lamborghini Urus, a carefully selected suv vehicle from the Velore collection. Its distinctive design, refined cabin and confident performance make it an excellent choice for exploring Monaco in comfort and style."
   },
   {
     "id": "17",
@@ -276,7 +656,30 @@
     "rating": 4.8,
     "image": "https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?auto=format&fit=crop&w=800&q=80",
     "bookedDates": [],
-    "reviews": []
+    "reviews": [
+      {
+        "id": "17-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "Audi RS6 Avant was in excellent condition and a pleasure to drive. The pickup was smooth and the car felt special throughout the trip."
+      },
+      {
+        "id": "17-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 5,
+        "text": "A memorable experience with the Audi RS6 Avant. Comfortable, beautifully presented and perfect for our time in Monaco."
+      },
+      {
+        "id": "17-r3",
+        "author": "Daniel R.",
+        "date": "2026-08-08",
+        "rating": 4,
+        "text": "Really enjoyed the Audi RS6 Avant. The team was helpful and the car matched the description. I would rent it again."
+      }
+    ],
+    "description": "Experience Audi RS6 Avant, a carefully selected luxury vehicle from the Velore collection. Its distinctive design, refined cabin and confident performance make it an excellent choice for exploring Monaco in comfort and style."
   },
   {
     "id": "18",
@@ -292,7 +695,30 @@
     "rating": 4.9,
     "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=800&q=80",
     "bookedDates": [],
-    "reviews": []
+    "reviews": [
+      {
+        "id": "18-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "Aston Martin DBX707 was in excellent condition and a pleasure to drive. The pickup was smooth and the car felt special throughout the trip."
+      },
+      {
+        "id": "18-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 5,
+        "text": "A memorable experience with the Aston Martin DBX707. Comfortable, beautifully presented and perfect for our time in Monaco."
+      },
+      {
+        "id": "18-r3",
+        "author": "Daniel R.",
+        "date": "2026-08-08",
+        "rating": 4,
+        "text": "Really enjoyed the Aston Martin DBX707. The team was helpful and the car matched the description. I would rent it again."
+      }
+    ],
+    "description": "Experience Aston Martin DBX707, a carefully selected suv vehicle from the Velore collection. Its distinctive design, refined cabin and confident performance make it an excellent choice for exploring Monaco in comfort and style."
   },
   {
     "id": "19",
@@ -308,7 +734,30 @@
     "rating": 4.7,
     "image": "https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=800&q=80",
     "bookedDates": [],
-    "reviews": []
+    "reviews": [
+      {
+        "id": "19-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "BMW M3 Competition was in excellent condition and a pleasure to drive. The pickup was smooth and the car felt special throughout the trip."
+      },
+      {
+        "id": "19-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 5,
+        "text": "A memorable experience with the BMW M3 Competition. Comfortable, beautifully presented and perfect for our time in Monaco."
+      },
+      {
+        "id": "19-r3",
+        "author": "Daniel R.",
+        "date": "2026-08-08",
+        "rating": 4,
+        "text": "Really enjoyed the BMW M3 Competition. The team was helpful and the car matched the description. I would rent it again."
+      }
+    ],
+    "description": "Experience BMW M3 Competition, a carefully selected sports vehicle from the Velore collection. Its distinctive design, refined cabin and confident performance make it an excellent choice for exploring Monaco in comfort and style."
   },
   {
     "id": "20",
@@ -324,6 +773,989 @@
     "rating": 4.9,
     "image": "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=800&q=80",
     "bookedDates": [],
-    "reviews": []
+    "reviews": [
+      {
+        "id": "20-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "Bentley Continental GT was in excellent condition and a pleasure to drive. The pickup was smooth and the car felt special throughout the trip."
+      },
+      {
+        "id": "20-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 5,
+        "text": "A memorable experience with the Bentley Continental GT. Comfortable, beautifully presented and perfect for our time in Monaco."
+      },
+      {
+        "id": "20-r3",
+        "author": "Daniel R.",
+        "date": "2026-08-08",
+        "rating": 4,
+        "text": "Really enjoyed the Bentley Continental GT. The team was helpful and the car matched the description. I would rent it again."
+      }
+    ],
+    "description": "Experience Bentley Continental GT, a carefully selected luxury vehicle from the Velore collection. Its distinctive design, refined cabin and confident performance make it an excellent choice for exploring Monaco in comfort and style."
+  },
+  {
+    "id": "21",
+    "brand": "Porsche",
+    "model": "Taycan Turbo",
+    "name": "Porsche Taycan Turbo",
+    "category": "Luxury",
+    "transmission": "Automatic",
+    "seats": 4,
+    "fuelType": "Electric",
+    "mileage": "150 km / day included",
+    "pricePerDay": 410,
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1611859266238-4b98091d9d9b?auto=format&fit=crop&w=900&q=80",
+    "bookedDates": [],
+    "description": "Discover the Porsche Taycan Turbo, a distinctive luxury in our Monaco collection. Enjoy a carefully prepared cabin, confident performance and an elegant way to explore the Riviera.",
+    "reviews": [
+      {
+        "id": "21-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "The Porsche Taycan Turbo was beautifully presented and a pleasure to drive. Pickup was easy and the whole trip felt special."
+      },
+      {
+        "id": "21-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 4,
+        "text": "We loved our time with the Porsche Taycan Turbo. Comfortable, clean and perfect for exploring Monaco."
+      }
+    ]
+  },
+  {
+    "id": "22",
+    "brand": "Ferrari",
+    "model": "Roma",
+    "name": "Ferrari Roma",
+    "category": "Sports",
+    "transmission": "Automatic",
+    "seats": 2,
+    "fuelType": "Petrol",
+    "mileage": "150 km / day included",
+    "pricePerDay": 680,
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=900&q=80",
+    "bookedDates": [],
+    "description": "Discover the Ferrari Roma, a distinctive sports in our Monaco collection. Enjoy a carefully prepared cabin, confident performance and an elegant way to explore the Riviera.",
+    "reviews": [
+      {
+        "id": "22-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "The Ferrari Roma was beautifully presented and a pleasure to drive. Pickup was easy and the whole trip felt special."
+      },
+      {
+        "id": "22-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 4,
+        "text": "We loved our time with the Ferrari Roma. Comfortable, clean and perfect for exploring Monaco."
+      }
+    ]
+  },
+  {
+    "id": "23",
+    "brand": "McLaren",
+    "model": "720S",
+    "name": "McLaren 720S",
+    "category": "Sports",
+    "transmission": "Automatic",
+    "seats": 2,
+    "fuelType": "Petrol",
+    "mileage": "150 km / day included",
+    "pricePerDay": 850,
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1621135802920-133df287f89c?auto=format&fit=crop&w=900&q=80",
+    "bookedDates": [],
+    "description": "Discover the McLaren 720S, a distinctive sports in our Monaco collection. Enjoy a carefully prepared cabin, confident performance and an elegant way to explore the Riviera.",
+    "reviews": [
+      {
+        "id": "23-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "The McLaren 720S was beautifully presented and a pleasure to drive. Pickup was easy and the whole trip felt special."
+      },
+      {
+        "id": "23-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 4,
+        "text": "We loved our time with the McLaren 720S. Comfortable, clean and perfect for exploring Monaco."
+      }
+    ]
+  },
+  {
+    "id": "24",
+    "brand": "Mercedes-Benz",
+    "model": "G-Class AMG",
+    "name": "Mercedes-Benz G-Class AMG",
+    "category": "SUV",
+    "transmission": "Automatic",
+    "seats": 5,
+    "fuelType": "Petrol",
+    "mileage": "150 km / day included",
+    "pricePerDay": 520,
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=900&q=80",
+    "bookedDates": [],
+    "description": "Discover the Mercedes-Benz G-Class AMG, a distinctive suv in our Monaco collection. Enjoy a carefully prepared cabin, confident performance and an elegant way to explore the Riviera.",
+    "reviews": [
+      {
+        "id": "24-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "The Mercedes-Benz G-Class AMG was beautifully presented and a pleasure to drive. Pickup was easy and the whole trip felt special."
+      },
+      {
+        "id": "24-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 4,
+        "text": "We loved our time with the Mercedes-Benz G-Class AMG. Comfortable, clean and perfect for exploring Monaco."
+      }
+    ]
+  },
+  {
+    "id": "25",
+    "brand": "Audi",
+    "model": "RS e-tron GT",
+    "name": "Audi RS e-tron GT",
+    "category": "Luxury",
+    "transmission": "Automatic",
+    "seats": 4,
+    "fuelType": "Electric",
+    "mileage": "150 km / day included",
+    "pricePerDay": 390,
+    "rating": 5.0,
+    "image": "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=900&q=80",
+    "bookedDates": [],
+    "description": "Discover the Audi RS e-tron GT, a distinctive luxury in our Monaco collection. Enjoy a carefully prepared cabin, confident performance and an elegant way to explore the Riviera.",
+    "reviews": [
+      {
+        "id": "25-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "The Audi RS e-tron GT was beautifully presented and a pleasure to drive. Pickup was easy and the whole trip felt special."
+      },
+      {
+        "id": "25-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 4,
+        "text": "We loved our time with the Audi RS e-tron GT. Comfortable, clean and perfect for exploring Monaco."
+      }
+    ]
+  },
+  {
+    "id": "26",
+    "brand": "BMW",
+    "model": "i7 M70",
+    "name": "BMW i7 M70",
+    "category": "Luxury",
+    "transmission": "Automatic",
+    "seats": 5,
+    "fuelType": "Electric",
+    "mileage": "150 km / day included",
+    "pricePerDay": 450,
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=900&q=80",
+    "bookedDates": [],
+    "description": "Discover the BMW i7 M70, a distinctive luxury in our Monaco collection. Enjoy a carefully prepared cabin, confident performance and an elegant way to explore the Riviera.",
+    "reviews": [
+      {
+        "id": "26-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "The BMW i7 M70 was beautifully presented and a pleasure to drive. Pickup was easy and the whole trip felt special."
+      },
+      {
+        "id": "26-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 4,
+        "text": "We loved our time with the BMW i7 M70. Comfortable, clean and perfect for exploring Monaco."
+      }
+    ]
+  },
+  {
+    "id": "27",
+    "brand": "Lexus",
+    "model": "LC 500",
+    "name": "Lexus LC 500",
+    "category": "Sports",
+    "transmission": "Automatic",
+    "seats": 4,
+    "fuelType": "Petrol",
+    "mileage": "150 km / day included",
+    "pricePerDay": 360,
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1614200187524-dc4b892ac6f6?auto=format&fit=crop&w=900&q=80",
+    "bookedDates": [],
+    "description": "Discover the Lexus LC 500, a distinctive sports in our Monaco collection. Enjoy a carefully prepared cabin, confident performance and an elegant way to explore the Riviera.",
+    "reviews": [
+      {
+        "id": "27-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "The Lexus LC 500 was beautifully presented and a pleasure to drive. Pickup was easy and the whole trip felt special."
+      },
+      {
+        "id": "27-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 4,
+        "text": "We loved our time with the Lexus LC 500. Comfortable, clean and perfect for exploring Monaco."
+      }
+    ]
+  },
+  {
+    "id": "28",
+    "brand": "Jaguar",
+    "model": "F-Type R",
+    "name": "Jaguar F-Type R",
+    "category": "Sports",
+    "transmission": "Automatic",
+    "seats": 2,
+    "fuelType": "Petrol",
+    "mileage": "150 km / day included",
+    "pricePerDay": 395,
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1503376713241-96215c2d9f76?auto=format&fit=crop&w=900&q=80",
+    "bookedDates": [],
+    "description": "Discover the Jaguar F-Type R, a distinctive sports in our Monaco collection. Enjoy a carefully prepared cabin, confident performance and an elegant way to explore the Riviera.",
+    "reviews": [
+      {
+        "id": "28-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "The Jaguar F-Type R was beautifully presented and a pleasure to drive. Pickup was easy and the whole trip felt special."
+      },
+      {
+        "id": "28-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 4,
+        "text": "We loved our time with the Jaguar F-Type R. Comfortable, clean and perfect for exploring Monaco."
+      }
+    ]
+  },
+  {
+    "id": "29",
+    "brand": "Maserati",
+    "model": "Levante Trofeo",
+    "name": "Maserati Levante Trofeo",
+    "category": "SUV",
+    "transmission": "Automatic",
+    "seats": 5,
+    "fuelType": "Petrol",
+    "mileage": "150 km / day included",
+    "pricePerDay": 430,
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=900&q=80",
+    "bookedDates": [],
+    "description": "Discover the Maserati Levante Trofeo, a distinctive suv in our Monaco collection. Enjoy a carefully prepared cabin, confident performance and an elegant way to explore the Riviera.",
+    "reviews": [
+      {
+        "id": "29-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "The Maserati Levante Trofeo was beautifully presented and a pleasure to drive. Pickup was easy and the whole trip felt special."
+      },
+      {
+        "id": "29-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 4,
+        "text": "We loved our time with the Maserati Levante Trofeo. Comfortable, clean and perfect for exploring Monaco."
+      }
+    ]
+  },
+  {
+    "id": "30",
+    "brand": "Bentley",
+    "model": "Bentayga Speed",
+    "name": "Bentley Bentayga Speed",
+    "category": "SUV",
+    "transmission": "Automatic",
+    "seats": 5,
+    "fuelType": "Petrol",
+    "mileage": "150 km / day included",
+    "pricePerDay": 710,
+    "rating": 5.0,
+    "image": "https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=900&q=80",
+    "bookedDates": [],
+    "description": "Discover the Bentley Bentayga Speed, a distinctive suv in our Monaco collection. Enjoy a carefully prepared cabin, confident performance and an elegant way to explore the Riviera.",
+    "reviews": [
+      {
+        "id": "30-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "The Bentley Bentayga Speed was beautifully presented and a pleasure to drive. Pickup was easy and the whole trip felt special."
+      },
+      {
+        "id": "30-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 4,
+        "text": "We loved our time with the Bentley Bentayga Speed. Comfortable, clean and perfect for exploring Monaco."
+      }
+    ]
+  },
+  {
+    "id": "31",
+    "brand": "Rolls-Royce",
+    "model": "Cullinan",
+    "name": "Rolls-Royce Cullinan",
+    "category": "SUV",
+    "transmission": "Automatic",
+    "seats": 5,
+    "fuelType": "Petrol",
+    "mileage": "150 km / day included",
+    "pricePerDay": 920,
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1631295868223-63265b40d9e4?auto=format&fit=crop&w=900&q=80",
+    "bookedDates": [],
+    "description": "Discover the Rolls-Royce Cullinan, a distinctive suv in our Monaco collection. Enjoy a carefully prepared cabin, confident performance and an elegant way to explore the Riviera.",
+    "reviews": [
+      {
+        "id": "31-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "The Rolls-Royce Cullinan was beautifully presented and a pleasure to drive. Pickup was easy and the whole trip felt special."
+      },
+      {
+        "id": "31-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 4,
+        "text": "We loved our time with the Rolls-Royce Cullinan. Comfortable, clean and perfect for exploring Monaco."
+      }
+    ]
+  },
+  {
+    "id": "32",
+    "brand": "Aston Martin",
+    "model": "DB12",
+    "name": "Aston Martin DB12",
+    "category": "Sports",
+    "transmission": "Automatic",
+    "seats": 2,
+    "fuelType": "Petrol",
+    "mileage": "150 km / day included",
+    "pricePerDay": 740,
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?auto=format&fit=crop&w=900&q=80",
+    "bookedDates": [],
+    "description": "Discover the Aston Martin DB12, a distinctive sports in our Monaco collection. Enjoy a carefully prepared cabin, confident performance and an elegant way to explore the Riviera.",
+    "reviews": [
+      {
+        "id": "32-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "The Aston Martin DB12 was beautifully presented and a pleasure to drive. Pickup was easy and the whole trip felt special."
+      },
+      {
+        "id": "32-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 4,
+        "text": "We loved our time with the Aston Martin DB12. Comfortable, clean and perfect for exploring Monaco."
+      }
+    ]
+  },
+  {
+    "id": "33",
+    "brand": "Chevrolet",
+    "model": "Corvette Stingray",
+    "name": "Chevrolet Corvette Stingray",
+    "category": "Sports",
+    "transmission": "Automatic",
+    "seats": 2,
+    "fuelType": "Petrol",
+    "mileage": "150 km / day included",
+    "pricePerDay": 330,
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=900&q=80",
+    "bookedDates": [],
+    "description": "Discover the Chevrolet Corvette Stingray, a distinctive sports in our Monaco collection. Enjoy a carefully prepared cabin, confident performance and an elegant way to explore the Riviera.",
+    "reviews": [
+      {
+        "id": "33-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "The Chevrolet Corvette Stingray was beautifully presented and a pleasure to drive. Pickup was easy and the whole trip felt special."
+      },
+      {
+        "id": "33-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 4,
+        "text": "We loved our time with the Chevrolet Corvette Stingray. Comfortable, clean and perfect for exploring Monaco."
+      }
+    ]
+  },
+  {
+    "id": "34",
+    "brand": "Nissan",
+    "model": "GT-R Premium",
+    "name": "Nissan GT-R Premium",
+    "category": "Sports",
+    "transmission": "Automatic",
+    "seats": 4,
+    "fuelType": "Petrol",
+    "mileage": "150 km / day included",
+    "pricePerDay": 370,
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1511994298241-608e28f14d3b?auto=format&fit=crop&w=900&q=80",
+    "bookedDates": [],
+    "description": "Discover the Nissan GT-R Premium, a distinctive sports in our Monaco collection. Enjoy a carefully prepared cabin, confident performance and an elegant way to explore the Riviera.",
+    "reviews": [
+      {
+        "id": "34-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "The Nissan GT-R Premium was beautifully presented and a pleasure to drive. Pickup was easy and the whole trip felt special."
+      },
+      {
+        "id": "34-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 4,
+        "text": "We loved our time with the Nissan GT-R Premium. Comfortable, clean and perfect for exploring Monaco."
+      }
+    ]
+  },
+  {
+    "id": "35",
+    "brand": "Toyota",
+    "model": "Supra GR",
+    "name": "Toyota Supra GR",
+    "category": "Sports",
+    "transmission": "Automatic",
+    "seats": 2,
+    "fuelType": "Petrol",
+    "mileage": "150 km / day included",
+    "pricePerDay": 240,
+    "rating": 5.0,
+    "image": "https://images.unsplash.com/photo-1621993202323-f7a4b4c0e1a9?auto=format&fit=crop&w=900&q=80",
+    "bookedDates": [],
+    "description": "Discover the Toyota Supra GR, a distinctive sports in our Monaco collection. Enjoy a carefully prepared cabin, confident performance and an elegant way to explore the Riviera.",
+    "reviews": [
+      {
+        "id": "35-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "The Toyota Supra GR was beautifully presented and a pleasure to drive. Pickup was easy and the whole trip felt special."
+      },
+      {
+        "id": "35-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 4,
+        "text": "We loved our time with the Toyota Supra GR. Comfortable, clean and perfect for exploring Monaco."
+      }
+    ]
+  },
+  {
+    "id": "36",
+    "brand": "Mercedes-Benz",
+    "model": "AMG SL 63",
+    "name": "Mercedes-Benz AMG SL 63",
+    "category": "Sports",
+    "transmission": "Automatic",
+    "seats": 4,
+    "fuelType": "Petrol",
+    "mileage": "150 km / day included",
+    "pricePerDay": 590,
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=900&q=80",
+    "bookedDates": [],
+    "description": "Discover the Mercedes-Benz AMG SL 63, a distinctive sports in our Monaco collection. Enjoy a carefully prepared cabin, confident performance and an elegant way to explore the Riviera.",
+    "reviews": [
+      {
+        "id": "36-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "The Mercedes-Benz AMG SL 63 was beautifully presented and a pleasure to drive. Pickup was easy and the whole trip felt special."
+      },
+      {
+        "id": "36-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 4,
+        "text": "We loved our time with the Mercedes-Benz AMG SL 63. Comfortable, clean and perfect for exploring Monaco."
+      }
+    ]
+  },
+  {
+    "id": "37",
+    "brand": "BMW",
+    "model": "M4 Competition",
+    "name": "BMW M4 Competition",
+    "category": "Sports",
+    "transmission": "Automatic",
+    "seats": 4,
+    "fuelType": "Petrol",
+    "mileage": "150 km / day included",
+    "pricePerDay": 310,
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=900&q=80",
+    "bookedDates": [],
+    "description": "Discover the BMW M4 Competition, a distinctive sports in our Monaco collection. Enjoy a carefully prepared cabin, confident performance and an elegant way to explore the Riviera.",
+    "reviews": [
+      {
+        "id": "37-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "The BMW M4 Competition was beautifully presented and a pleasure to drive. Pickup was easy and the whole trip felt special."
+      },
+      {
+        "id": "37-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 4,
+        "text": "We loved our time with the BMW M4 Competition. Comfortable, clean and perfect for exploring Monaco."
+      }
+    ]
+  },
+  {
+    "id": "38",
+    "brand": "Audi",
+    "model": "RS Q8",
+    "name": "Audi RS Q8",
+    "category": "SUV",
+    "transmission": "Automatic",
+    "seats": 5,
+    "fuelType": "Petrol",
+    "mileage": "150 km / day included",
+    "pricePerDay": 405,
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=900&q=80",
+    "bookedDates": [],
+    "description": "Discover the Audi RS Q8, a distinctive suv in our Monaco collection. Enjoy a carefully prepared cabin, confident performance and an elegant way to explore the Riviera.",
+    "reviews": [
+      {
+        "id": "38-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "The Audi RS Q8 was beautifully presented and a pleasure to drive. Pickup was easy and the whole trip felt special."
+      },
+      {
+        "id": "38-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 4,
+        "text": "We loved our time with the Audi RS Q8. Comfortable, clean and perfect for exploring Monaco."
+      }
+    ]
+  },
+  {
+    "id": "39",
+    "brand": "Land Rover",
+    "model": "Defender 110",
+    "name": "Land Rover Defender 110",
+    "category": "SUV",
+    "transmission": "Automatic",
+    "seats": 5,
+    "fuelType": "Diesel",
+    "mileage": "150 km / day included",
+    "pricePerDay": 320,
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=900&q=80",
+    "bookedDates": [],
+    "description": "Discover the Land Rover Defender 110, a distinctive suv in our Monaco collection. Enjoy a carefully prepared cabin, confident performance and an elegant way to explore the Riviera.",
+    "reviews": [
+      {
+        "id": "39-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "The Land Rover Defender 110 was beautifully presented and a pleasure to drive. Pickup was easy and the whole trip felt special."
+      },
+      {
+        "id": "39-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 4,
+        "text": "We loved our time with the Land Rover Defender 110. Comfortable, clean and perfect for exploring Monaco."
+      }
+    ]
+  },
+  {
+    "id": "40",
+    "brand": "Porsche",
+    "model": "Panamera GTS",
+    "name": "Porsche Panamera GTS",
+    "category": "Luxury",
+    "transmission": "Automatic",
+    "seats": 4,
+    "fuelType": "Petrol",
+    "mileage": "150 km / day included",
+    "pricePerDay": 470,
+    "rating": 5.0,
+    "image": "https://images.unsplash.com/photo-1503376713241-96215c2d9f76?auto=format&fit=crop&w=900&q=80",
+    "bookedDates": [],
+    "description": "Discover the Porsche Panamera GTS, a distinctive luxury in our Monaco collection. Enjoy a carefully prepared cabin, confident performance and an elegant way to explore the Riviera.",
+    "reviews": [
+      {
+        "id": "40-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "The Porsche Panamera GTS was beautifully presented and a pleasure to drive. Pickup was easy and the whole trip felt special."
+      },
+      {
+        "id": "40-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 4,
+        "text": "We loved our time with the Porsche Panamera GTS. Comfortable, clean and perfect for exploring Monaco."
+      }
+    ]
+  },
+  {
+    "id": "41",
+    "brand": "Ferrari",
+    "model": "Portofino M",
+    "name": "Ferrari Portofino M",
+    "category": "Sports",
+    "transmission": "Automatic",
+    "seats": 2,
+    "fuelType": "Petrol",
+    "mileage": "150 km / day included",
+    "pricePerDay": 760,
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&w=900&q=80",
+    "bookedDates": [],
+    "description": "Discover the Ferrari Portofino M, a distinctive sports in our Monaco collection. Enjoy a carefully prepared cabin, confident performance and an elegant way to explore the Riviera.",
+    "reviews": [
+      {
+        "id": "41-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "The Ferrari Portofino M was beautifully presented and a pleasure to drive. Pickup was easy and the whole trip felt special."
+      },
+      {
+        "id": "41-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 4,
+        "text": "We loved our time with the Ferrari Portofino M. Comfortable, clean and perfect for exploring Monaco."
+      }
+    ]
+  },
+  {
+    "id": "42",
+    "brand": "Lamborghini",
+    "model": "Huracán EVO Spyder",
+    "name": "Lamborghini Huracán EVO Spyder",
+    "category": "Sports",
+    "transmission": "Automatic",
+    "seats": 2,
+    "fuelType": "Petrol",
+    "mileage": "150 km / day included",
+    "pricePerDay": 880,
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=900&q=80",
+    "bookedDates": [],
+    "description": "Discover the Lamborghini Huracán EVO Spyder, a distinctive sports in our Monaco collection. Enjoy a carefully prepared cabin, confident performance and an elegant way to explore the Riviera.",
+    "reviews": [
+      {
+        "id": "42-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "The Lamborghini Huracán EVO Spyder was beautifully presented and a pleasure to drive. Pickup was easy and the whole trip felt special."
+      },
+      {
+        "id": "42-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 4,
+        "text": "We loved our time with the Lamborghini Huracán EVO Spyder. Comfortable, clean and perfect for exploring Monaco."
+      }
+    ]
+  },
+  {
+    "id": "43",
+    "brand": "Mercedes-Benz",
+    "model": "S-Class 580",
+    "name": "Mercedes-Benz S-Class 580",
+    "category": "Luxury",
+    "transmission": "Automatic",
+    "seats": 5,
+    "fuelType": "Hybrid",
+    "mileage": "150 km / day included",
+    "pricePerDay": 420,
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=900&q=80",
+    "bookedDates": [],
+    "description": "Discover the Mercedes-Benz S-Class 580, a distinctive luxury in our Monaco collection. Enjoy a carefully prepared cabin, confident performance and an elegant way to explore the Riviera.",
+    "reviews": [
+      {
+        "id": "43-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "The Mercedes-Benz S-Class 580 was beautifully presented and a pleasure to drive. Pickup was easy and the whole trip felt special."
+      },
+      {
+        "id": "43-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 4,
+        "text": "We loved our time with the Mercedes-Benz S-Class 580. Comfortable, clean and perfect for exploring Monaco."
+      }
+    ]
+  },
+  {
+    "id": "44",
+    "brand": "BMW",
+    "model": "XM Label",
+    "name": "BMW XM Label",
+    "category": "SUV",
+    "transmission": "Automatic",
+    "seats": 5,
+    "fuelType": "Hybrid",
+    "mileage": "150 km / day included",
+    "pricePerDay": 560,
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1556189250-72ba954cfc2b?auto=format&fit=crop&w=900&q=80",
+    "bookedDates": [],
+    "description": "Discover the BMW XM Label, a distinctive suv in our Monaco collection. Enjoy a carefully prepared cabin, confident performance and an elegant way to explore the Riviera.",
+    "reviews": [
+      {
+        "id": "44-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "The BMW XM Label was beautifully presented and a pleasure to drive. Pickup was easy and the whole trip felt special."
+      },
+      {
+        "id": "44-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 4,
+        "text": "We loved our time with the BMW XM Label. Comfortable, clean and perfect for exploring Monaco."
+      }
+    ]
+  },
+  {
+    "id": "45",
+    "brand": "Volvo",
+    "model": "XC90 Recharge",
+    "name": "Volvo XC90 Recharge",
+    "category": "SUV",
+    "transmission": "Automatic",
+    "seats": 7,
+    "fuelType": "Hybrid",
+    "mileage": "150 km / day included",
+    "pricePerDay": 290,
+    "rating": 5.0,
+    "image": "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=900&q=80",
+    "bookedDates": [],
+    "description": "Discover the Volvo XC90 Recharge, a distinctive suv in our Monaco collection. Enjoy a carefully prepared cabin, confident performance and an elegant way to explore the Riviera.",
+    "reviews": [
+      {
+        "id": "45-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "The Volvo XC90 Recharge was beautifully presented and a pleasure to drive. Pickup was easy and the whole trip felt special."
+      },
+      {
+        "id": "45-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 4,
+        "text": "We loved our time with the Volvo XC90 Recharge. Comfortable, clean and perfect for exploring Monaco."
+      }
+    ]
+  },
+  {
+    "id": "46",
+    "brand": "Tesla",
+    "model": "Model S Plaid",
+    "name": "Tesla Model S Plaid",
+    "category": "Luxury",
+    "transmission": "Automatic",
+    "seats": 5,
+    "fuelType": "Electric",
+    "mileage": "150 km / day included",
+    "pricePerDay": 350,
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1580274455191-1c62238fa333?auto=format&fit=crop&w=900&q=80",
+    "bookedDates": [],
+    "description": "Discover the Tesla Model S Plaid, a distinctive luxury in our Monaco collection. Enjoy a carefully prepared cabin, confident performance and an elegant way to explore the Riviera.",
+    "reviews": [
+      {
+        "id": "46-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "The Tesla Model S Plaid was beautifully presented and a pleasure to drive. Pickup was easy and the whole trip felt special."
+      },
+      {
+        "id": "46-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 4,
+        "text": "We loved our time with the Tesla Model S Plaid. Comfortable, clean and perfect for exploring Monaco."
+      }
+    ]
+  },
+  {
+    "id": "47",
+    "brand": "Genesis",
+    "model": "G90",
+    "name": "Genesis G90",
+    "category": "Luxury",
+    "transmission": "Automatic",
+    "seats": 5,
+    "fuelType": "Petrol",
+    "mileage": "150 km / day included",
+    "pricePerDay": 330,
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=900&q=80",
+    "bookedDates": [],
+    "description": "Discover the Genesis G90, a distinctive luxury in our Monaco collection. Enjoy a carefully prepared cabin, confident performance and an elegant way to explore the Riviera.",
+    "reviews": [
+      {
+        "id": "47-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "The Genesis G90 was beautifully presented and a pleasure to drive. Pickup was easy and the whole trip felt special."
+      },
+      {
+        "id": "47-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 4,
+        "text": "We loved our time with the Genesis G90. Comfortable, clean and perfect for exploring Monaco."
+      }
+    ]
+  },
+  {
+    "id": "48",
+    "brand": "Cadillac",
+    "model": "Escalade V",
+    "name": "Cadillac Escalade V",
+    "category": "SUV",
+    "transmission": "Automatic",
+    "seats": 7,
+    "fuelType": "Petrol",
+    "mileage": "150 km / day included",
+    "pricePerDay": 610,
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=900&q=80",
+    "bookedDates": [],
+    "description": "Discover the Cadillac Escalade V, a distinctive suv in our Monaco collection. Enjoy a carefully prepared cabin, confident performance and an elegant way to explore the Riviera.",
+    "reviews": [
+      {
+        "id": "48-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "The Cadillac Escalade V was beautifully presented and a pleasure to drive. Pickup was easy and the whole trip felt special."
+      },
+      {
+        "id": "48-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 4,
+        "text": "We loved our time with the Cadillac Escalade V. Comfortable, clean and perfect for exploring Monaco."
+      }
+    ]
+  },
+  {
+    "id": "49",
+    "brand": "Alfa Romeo",
+    "model": "Giulia Quadrifoglio",
+    "name": "Alfa Romeo Giulia Quadrifoglio",
+    "category": "Sports",
+    "transmission": "Automatic",
+    "seats": 5,
+    "fuelType": "Petrol",
+    "mileage": "150 km / day included",
+    "pricePerDay": 295,
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=900&q=80",
+    "bookedDates": [],
+    "description": "Discover the Alfa Romeo Giulia Quadrifoglio, a distinctive sports in our Monaco collection. Enjoy a carefully prepared cabin, confident performance and an elegant way to explore the Riviera.",
+    "reviews": [
+      {
+        "id": "49-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "The Alfa Romeo Giulia Quadrifoglio was beautifully presented and a pleasure to drive. Pickup was easy and the whole trip felt special."
+      },
+      {
+        "id": "49-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 4,
+        "text": "We loved our time with the Alfa Romeo Giulia Quadrifoglio. Comfortable, clean and perfect for exploring Monaco."
+      }
+    ]
+  },
+  {
+    "id": "50",
+    "brand": "Lexus",
+    "model": "RX 500h",
+    "name": "Lexus RX 500h",
+    "category": "SUV",
+    "transmission": "Automatic",
+    "seats": 5,
+    "fuelType": "Hybrid",
+    "mileage": "150 km / day included",
+    "pricePerDay": 270,
+    "rating": 5.0,
+    "image": "https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=900&q=80",
+    "bookedDates": [],
+    "description": "Discover the Lexus RX 500h, a distinctive suv in our Monaco collection. Enjoy a carefully prepared cabin, confident performance and an elegant way to explore the Riviera.",
+    "reviews": [
+      {
+        "id": "50-r1",
+        "author": "Alex M.",
+        "date": "2026-10-12",
+        "rating": 5,
+        "text": "The Lexus RX 500h was beautifully presented and a pleasure to drive. Pickup was easy and the whole trip felt special."
+      },
+      {
+        "id": "50-r2",
+        "author": "Sophie L.",
+        "date": "2026-09-24",
+        "rating": 4,
+        "text": "We loved our time with the Lexus RX 500h. Comfortable, clean and perfect for exploring Monaco."
+      }
+    ]
   }
 ]

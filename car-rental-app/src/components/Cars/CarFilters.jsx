@@ -1,7 +1,7 @@
 import CheckboxGroup from '../UI/CheckboxGroup'
 import SearchBar from '../UI/SearchBar'
 import { CATEGORIES, SORT_OPTIONS, TRANSMISSIONS } from '../../utils/carOptions'
-import styles from './CarFilters.module.css'
+import styles from '../../styles/CarFilters.module.css'
 
 export default function CarFilters({
   query,

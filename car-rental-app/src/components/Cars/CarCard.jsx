@@ -1,16 +1,22 @@
 import { memo } from 'react'
 import { Link } from 'react-router-dom'
-import styles from './CarCard.module.css'
+import styles from '../../styles/CarCard.module.css'
 
 function CarCard({ car }) {
   return (
     <article className={styles.card}>
-      <img
+      <Link
+        to={`/cars/${car.id}`}
+        className={styles.detailsLink}
+        aria-label={`View details for ${car.name}`}
+      >
+        <img
         className={styles.image}
         src={car.image}
         alt={car.name}
         loading="lazy"
-      />
+        />
+      </Link>
       <div className={styles.body}>
         <span className={styles.category}>{car.category}</span>
         <h3 className={styles.name}>{car.name}</h3>

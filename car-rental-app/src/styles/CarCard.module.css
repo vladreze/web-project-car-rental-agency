@@ -7,8 +7,8 @@
 
 .image {
   width: 100%;
-  aspect-ratio: 4 / 3;
-  object-fit: cover; 
+  aspect-ratio: 1.35 / 1;
+  object-fit: cover;
   background: var(--color-border);
 }
 
@@ -54,11 +54,12 @@
 }
 
 .button {
-  padding: 8px var(--space-4);
-  background: var(--color-accent);
+  padding: 12px var(--space-4);
+  background: var(--color-button);
   color: #fff;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 600;
+  border-radius: 2px;
 }
 
 .button:hover {

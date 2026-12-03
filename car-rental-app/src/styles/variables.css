@@ -5,13 +5,12 @@
   --color-muted: #6b6b6b;
   --color-border: #e5e5e2;
   --color-accent: #2f54f5;
+  --color-button: #307bcc;
   --color-dark: #17181f;
 
-  --font-main: 'Manrope', system-ui, sans-serif;
+  --font-main: "Manrope", system-ui, sans-serif;
 
   --header-height: 72px;
-  --sidebar-width: 280px;  
-  --menu-indent: 16px;     
 
   --space-1: 4px;
   --space-2: 8px;

@@ -1,5 +1,5 @@
 import CarCard from './CarCard'
-import styles from './CarGrid.module.css'
+import styles from '../../styles/CarGrid.module.css'
 
 export default function CarGrid({ cars }) {
   if (cars.length === 0) {

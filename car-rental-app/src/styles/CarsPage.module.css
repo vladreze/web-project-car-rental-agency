@@ -28,3 +28,99 @@
   font-size: 13px;
   color: var(--color-muted);
 }
+
+.catalogLayout {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  align-items: start;
+  gap: 28px;
+}
+.filtersAside {
+  min-width: 0;
+  position: sticky;
+  top: calc(var(--header-height) + 16px);
+  align-self: start;
+}
+.results {
+  min-width: 0;
+}
+@media (max-width: 800px) {
+  .catalogLayout {
+    grid-template-columns: 1fr;
+  }
+  .filtersAside {
+    position: static;
+  }
+}
+.homePage {
+  padding-top: 8px;
+}
+.pageSection {
+  padding: clamp(44px, 6vw, 88px) clamp(20px, 5vw, 100px);
+  scroll-margin-top: calc(var(--header-height) + 12px);
+}
+.more {
+  color: var(--color-accent);
+  font-weight: 600;
+}
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 28px;
+}
+.gallery img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+.contactCard {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  min-height: 440px;
+  margin-top: 30px;
+  border: 1px solid var(--color-border);
+  background: white;
+}
+.mapPlaceholder {
+  display: grid;
+  place-items: center;
+  min-height: 300px;
+  background: linear-gradient(135deg, #e8e8e8, #d6d6d6);
+  color: #777;
+  letter-spacing: 0.2em;
+}
+.contactInfo {
+  padding: clamp(24px, 4vw, 56px);
+}
+.contactInfo h2 {
+  font-size: clamp(24px, 3vw, 36px);
+  font-weight: 500;
+}
+.contactInfo p,
+.contactInfo dd {
+  color: var(--color-muted);
+  line-height: 1.7;
+}
+.contactInfo dl {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 12px;
+  border-top: 1px solid var(--color-border);
+  padding-top: 18px;
+}
+.contactInfo dt {
+  color: var(--color-muted);
+}
+.contactInfo dd {
+  margin: 0;
+  color: var(--color-text);
+}
+@media (max-width: 700px) {
+  .gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .contactCard {
+    grid-template-columns: 1fr;
+  }
+}

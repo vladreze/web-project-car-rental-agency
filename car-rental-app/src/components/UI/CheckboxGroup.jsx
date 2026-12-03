@@ -1,4 +1,4 @@
-import styles from './CheckboxGroup.module.css'
+import styles from '../../styles/CheckboxGroup.module.css'
 
 export default function CheckboxGroup({ title, options, selected, onChange }) {
   const handleToggle = (option) => {

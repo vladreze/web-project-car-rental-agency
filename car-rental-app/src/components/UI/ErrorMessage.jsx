@@ -1,4 +1,4 @@
-import styles from './ErrorMessage.module.css'
+import styles from '../../styles/ErrorMessage.module.css'
 
 export default function ErrorMessage({ message, onRetry }) {
   return (

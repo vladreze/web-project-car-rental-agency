@@ -24,5 +24,6 @@
 @media (max-width: 768px) {
   .footer {
     padding: var(--space-3);
+    margin: 0;
   }
 }

@@ -1,15 +1,6 @@
-.layout {
-  height: 100vh;
-  height: 100dvh;
-  display: flex;
-  flex-direction: column;
-}
+.layout { min-height:100vh; display:flex; flex-direction:column; }
 
-.body {
-  flex: 1;
-  min-height: 0;
-  display: flex;
-}
+.body { flex:1; min-height:0; display:flex; }
 
 .main {
   flex: 1;
@@ -18,18 +9,14 @@
   flex-direction: column;
 }
 
-.scroll {
-  flex: 1;
-  min-height: 0;
-  overflow-y: auto;
-  display: flex;
-  flex-direction: column;
-}
+.scroll { flex:1; min-height:0; overflow-y:auto; display:flex; flex-direction:column; }
 
 .content {
   flex: 1;
-  padding: var(--space-4) var(--space-5);
+  width:100%;
 }
+.pageSection { padding:clamp(44px,6vw,88px) clamp(20px,5vw,100px); scroll-margin-top:20px; }
+:global(html) { scroll-behavior:smooth; }
 
 @media (max-width: 768px) {
   .content {
