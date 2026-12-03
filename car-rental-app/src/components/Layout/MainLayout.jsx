@@ -3,28 +3,34 @@ import { useEffect, useState } from "react";
 import Header from "./Header";
 import HeroSection from "./HeroSection";
 import Footer from "./Footer";
-import CarsPage from "../../pages/CarsPage";
-import GalleryPage from "../../pages/GalleryPage";
-import ContactsPage from "../../pages/ContactsPage";
 import styles from "../../styles/MainLayout.module.css";
 
+const SECTION_PATHS = {
+  cars: "/cars",
+  gallery: "/gallery",
+  contacts: "/contacts",
+};
+
 export default function MainLayout() {
-  const [activeSection, setActiveSection] = useState("cars");
   const [scrollRequest, setScrollRequest] = useState(null);
   const location = useLocation();
   const navigate = useNavigate();
-  const isDetailsPage = location.pathname.startsWith("/cars/");
+  const activeSection = location.pathname === "/gallery"
+    ? "gallery"
+    : location.pathname === "/contacts"
+      ? "contacts"
+      : "cars";
 
   const handleSectionChange = (section) => {
-    setActiveSection(section);
-    setScrollRequest({ section, key: Date.now() });
-    if (isDetailsPage) {
-      navigate("/");
-    }
+    const path = SECTION_PATHS[section];
+    if (!path) return;
+    setScrollRequest({ section, path, key: Date.now() });
+    navigate(path);
   };
 
   useEffect(() => {
-    if (!scrollRequest || isDetailsPage) return undefined;
+    if (!scrollRequest || location.pathname !== scrollRequest.path)
+      return undefined;
     const sectionId = scrollRequest.section === "cars" ? "catalog" : scrollRequest.section;
     const frame = requestAnimationFrame(() => {
       document.getElementById(sectionId)?.scrollIntoView({
@@ -34,7 +40,7 @@ export default function MainLayout() {
       setScrollRequest(null);
     });
     return () => cancelAnimationFrame(frame);
-  }, [isDetailsPage, location.pathname, scrollRequest]);
+  }, [location.pathname, scrollRequest]);
 
   return (
     <div className={styles.layout}>
@@ -44,15 +50,7 @@ export default function MainLayout() {
       />
       <HeroSection onExploreCars={() => handleSectionChange("cars")} />
       <main className={styles.content}>
-        {isDetailsPage ? (
-          <Outlet />
-        ) : activeSection === "gallery" ? (
-          <GalleryPage />
-        ) : activeSection === "contacts" ? (
-          <ContactsPage />
-        ) : (
-          <CarsPage />
-        )}
+        <Outlet />
         <Footer />
       </main>
     </div>

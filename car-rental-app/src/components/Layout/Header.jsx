@@ -3,9 +3,9 @@ import { Link } from "react-router-dom";
 import styles from "../../styles/Header.module.css";
 
 const NAV_ITEMS = [
-  { to: "#catalog", label: "Cars", section: "cars" },
-  { to: "#gallery", label: "Gallery", section: "gallery" },
-  { to: "#contacts", label: "Contacts", section: "contacts" },
+  { to: "/cars", label: "Cars", section: "cars" },
+  { to: "/gallery", label: "Gallery", section: "gallery" },
+  { to: "/contacts", label: "Contacts", section: "contacts" },
 ];
 
 function readProfile() {
